@@ -1,0 +1,313 @@
+/* ===== GLOBAL STYLES ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    padding-bottom: 40px;
+}
+
+/* ===== HEADER & NAVIGATION ===== */
+header {
+    background-color: #004d40;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background: rgba(255,255,255,0.1);
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+/* ===== HEADINGS & TEXT ===== */
+h2 {
+    padding: 0 15px;
+    margin: 20px 0 10px 0;
+    color: #004d40;
+}
+
+p {
+    padding: 0 15px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* ===== HOME PAGE STYLES ===== */
+.welcome {
+    background: #00796b;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.welcome h2 {
+    color: white;
+    margin: 0 0 10px 0;
+}
+
+.products {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 15px;
+}
+
+.product {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.product img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.product h3, .product p {
+    padding: 10px 15px 0 15px;
+}
+
+.product a {
+    display: block;
+    background: #e0f2f1;
+    color: #00796b;
+    text-align: center;
+    padding: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.product a:hover {
+    background: #b2dfdb;
+}
+
+/* ===== SHOP LIST PAGE ===== */
+a.shop {
+    display: flex;
+    align-items: center;
+    background: white;
+    margin: 10px 15px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: #333;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+a.shop:hover {
+    background-color: #e0f2f1;
+    transform: scale(1.02);
+}
+
+a.shop img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-right: 20px;
+    border-radius: 5px;
+}
+
+a.shop h3 {
+    font-size: 18px;
+    color: #00796b;
+    margin: 0;
+}
+
+/* ===== INDIVIDUAL SHOP / MOVIE DETAILS ===== */
+.shop-detail-container {
+    padding: 15px;
+}
+
+.shop-detail-container h2 {
+    text-align: center;
+    margin: 10px 0 20px 0;
+}
+
+.shop-logo-large {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.shop-gallery {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.shop-gallery img {
+    width: 32%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.movie-poster-large {
+    width: 100%;
+    max-width: 300px;
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 8px;
+}
+
+/* Detail Page Text Elements */
+.store-info-title, .synopsis-title {
+    color: #004d40;
+    margin: 20px 0 10px 0;
+    font-size: 18px;
+    padding: 0 15px;
+}
+
+.store-info-list {
+    list-style-type: none;
+    padding: 0 15px;
+    margin-top: 10px;
+    line-height: 1.8;
+}
+
+/* ===== MOVIES LIST PAGE ===== */
+.movie-card {
+    display: flex;
+    background: white;
+    margin: 10px 15px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: #333;
+    transition: transform 0.2s;
+}
+
+.movie-card:hover {
+    transform: scale(1.02);
+}
+
+.movie-card img {
+    width: 110px;
+    height: 160px;
+    object-fit: cover;
+}
+
+.movie-info {
+    padding: 15px;
+}
+
+.movie-info h3 {
+    margin-bottom: 10px;
+    color: #004d40;
+}
+
+/* ===== MAP & ABOUT IMAGES ===== */
+.map-image {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+}
+
+.map-caption {
+    text-align: center;
+    color: #666;
+    margin-top: 15px;
+}
+
+.about-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 15px;
+}
+
+.about-gallery img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* ===== CONTACT FORM ===== */
+.contact-image {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+button {
+    background: #00796b;
+    color: white;
+    border: none;
+    padding: 14px;
+    width: 100%;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #004d40;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 14px;
+    margin-top: 20px;
+}
